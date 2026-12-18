@@ -93,9 +93,10 @@ For information on developing and using the IVI.NET DSC, see:
 The IVI.NET DSC depends on .NET Standard 2.0 for dual-targeted drivers and supports Windows 10 (64-bit) and Windows 11.
 
 | ------------ | --------------- |
-| [IviDriverCoreSharedComponent_110.exe](../downloads/Shared%20Components/IviDriverCoreSharedComponent_110.exe)  | This file is an executable installer that installs the IVI.NET DriverCore Shared Component on either a 32-bit or 64-bit system. |
-|  IVI.NET DSC 1.1.0 — source code (coming soon)  | The complete corresponding source code of the version above, published as open source. |
-| [IVI.NET DSC Release Notes (docx)](../downloads/Shared%20Components/IVI.NET%20DriverCore%20Shared%20Component%20Release%20Notes_1.1.0.docx) | This document provides information on the current version of the IVI.NET DriverCore Shared Component, including known issues. |
+| [IviDriverCoreSharedComponent_120.exe](../downloads/Shared%20Components/IviDriverCoreSharedComponent_120.exe)  | This file is an executable installer that installs the IVI.NET DriverCore Shared Component on either a 32-bit or 64-bit system. |
+|  IVI.NET DSC 1.2.0 — source code (coming soon)  | The complete corresponding source code of the version above, published as open source. |
+| [IVI.NET DSC Release Notes (docx)](../downloads/Shared%20Components/IVI.NET%20DriverCore%20Shared%20Component%20Release%20Notes_1.2.0.docx) | This document provides information on the current version of the IVI.NET DriverCore Shared Component, including known issues. |
+| [Older IVI.NET DriverCore Shared Component Versions](OlderIviNetDriverCoreSharedComponent.html) | Download older versions of the IVI.NET DriverCore Shared Component. |
 
 ## VISA and VISA.NET Shared Components
 
