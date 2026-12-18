@@ -2,7 +2,7 @@
 layout: default
 parent: Shared Components
 title: IVI Foundation End-User License Agreement
-nav_order: 4
+nav_order: 5
 ---
 
 # The IVI End-User License Agreement
